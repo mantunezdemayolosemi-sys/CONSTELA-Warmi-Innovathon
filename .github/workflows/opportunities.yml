@@ -1,0 +1,41 @@
+name: Actualizar eventos de Lima
+on:
+  schedule:
+    - cron: '37 8 * * *' # 03:37 America/Lima; GitHub puede demorar la ejecución.
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lima-catalog
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'mantunezdemayolosemi-sys/CONSTELA-Warmi-Innovathon' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run opportunities:sync -- --snapshot
+        id: collect
+        continue-on-error: true
+      - name: Publicar solo el catálogo validado
+        run: |
+          git add -- data/opportunities.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: actualizar eventos públicos de Lima'
+          git push origin HEAD:main
+          # Si main avanzó, falla sin sobrescribir el trabajo de otra integrante.
+      - name: Señalar fallos de la fuente
+        if: steps.collect.outcome == 'failure'
+        run: exit 1

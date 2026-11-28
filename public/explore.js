@@ -133,9 +133,15 @@ export function createExplorer({send,showDiscovery,showAccount,showOpportunities
     });
     if(!data.sources.length) status.append(el('p','','Todavía no hay una sincronización disponible.'));
     const count=el('p','opportunity-count',`${data.items.length} ${data.items.length===1?'oportunidad disponible':'oportunidades disponibles'}`);count.setAttribute('role','status');results.append(count);
+    const outdated=['stale','unavailable'].includes(data.catalog_status);
+    if(outdated) {
+      const warning=el('p','opportunity-source','La agenda necesita una actualización. Puedes consultar los próximos eventos directamente en ');
+      const original=el('a','','hack0 ↗');original.href='https://hack0.dev/';original.target='_blank';original.rel='noopener noreferrer';
+      warning.append(original);results.append(warning);
+    }
     if(!data.items.length) {
       const empty=el('div','opportunity-empty');
-      empty.append(el('span','empty-star','✧'),el('h2','','Todavía hay mundos por descubrir.'),el('p','',filters.scope==='recommended'?'No encontramos convocatorias vigentes en Lima para tus galaxias y filtros. Puedes ver el catálogo de Lima o cambiar los filtros.':'No hay convocatorias vigentes en Lima con estos filtros. Prueba otra modalidad o tipo de oportunidad.'));
+      empty.append(el('span','empty-star','✧'),el('h2','',outdated?'Estamos actualizando la agenda.':'Todavía hay mundos por descubrir.'),el('p','',outdated?'No tenemos convocatorias recientes que mostrar con estos filtros. Vuelve a consultar más tarde o revisa la agenda original.':filters.scope==='recommended'?'No encontramos convocatorias vigentes en Lima para tus galaxias y filtros. Puedes ver el catálogo de Lima o cambiar los filtros.':'No hay convocatorias vigentes en Lima con estos filtros. Prueba otra modalidad o tipo de oportunidad.'));
       if(filters.scope!=='all')empty.append(button('Explorar todo el catálogo de Lima',()=>{filters.scope='all';content.querySelector('select[name=scope]').value='all';loadOpportunities();}));
       results.append(empty);return;
     }

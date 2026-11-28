@@ -3,7 +3,8 @@ import { createOpportunityCatalog } from '../src/opportunities.js';
 const catalog=createOpportunityCatalog();
 await catalog.load();
 const result=await catalog.sync();
-if (process.argv.includes('--snapshot') && result.sources.every(s=>s.status==='ok')) {
+if (process.argv.includes('--snapshot')) {
+  // Publish source failures too: preserve original dates and remove blocked data.
   const {cache_saved,...snapshot}=result;
   await writeFile(new URL('../data/opportunities.json',import.meta.url),JSON.stringify(snapshot,null,2)+'\n');
 }

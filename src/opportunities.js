@@ -37,7 +37,7 @@ const sourceState = z.object({
   checked_at: z.iso.datetime().nullable(), succeeded_at: z.iso.datetime().nullable(),
   status: z.enum(['ok', 'partial', 'unavailable', 'blocked']),
 });
-const snapshotSchema = z.object({ version: z.literal(1), items: z.array(opportunitySchema).max(1000), sources: z.array(sourceState).max(3) });
+export const snapshotSchema = z.object({ version: z.literal(1), items: z.array(opportunitySchema).max(1000), sources: z.array(sourceState).max(3) });
 
 export const opportunitiesQuery = z.strictObject({
   scope: z.enum(['recommended','all']).default('recommended'),
@@ -72,7 +72,10 @@ export function recommend(snapshot, interests, discovery, filters, now = Date.no
     }).filter(o => filters.scope === 'all' || exploring || o.matched_galaxies.length)
     .sort((a,b) => b.matched_galaxies.length - a.matched_galaxies.length ||
       Date.parse(a.starts_at ?? a.ends_at) - Date.parse(b.starts_at ?? b.ends_at) || a.title.localeCompare(b.title));
-  return { items, sources: snapshot.sources.filter(s=>s.id==='hack0'), interests, area:'Lima, Perú',
+  const activeSources = snapshot.sources.filter(s=>s.id==='hack0');
+  const latestCheck = Math.max(0,...activeSources.map(s=>Date.parse(s.succeeded_at)||0));
+  const catalog_status = !latestCheck ? 'unavailable' : now-latestCheck>36*hours ? 'stale' : 'fresh';
+  return { items, sources: activeSources, catalog_status, interests, area:'Lima, Perú',
     coverage: 'Demo de Lima Metropolitana, Perú. Agenda pública de hack0 y enlaces a los organizadores. Solo sedes presenciales o híbridas identificadas en Lima; cobertura principalmente tecnológica.' };
 }
 

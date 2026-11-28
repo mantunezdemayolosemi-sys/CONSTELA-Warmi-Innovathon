@@ -2,6 +2,7 @@ import { buildApp } from '../src/app.js';
 import { readConfig } from '../src/config.js';
 import { createGateway } from '../src/supabase.js';
 import { createOpportunityCatalog } from '../src/opportunities.js';
+import { withPublishedCatalog } from '../src/published-opportunities.js';
 
 // One initialized application per warm function; never start a listening port.
 export function createServerlessHandler(initialize) {
@@ -28,7 +29,7 @@ export default createServerlessHandler(async () => {
   const opportunities = createOpportunityCatalog();
   await opportunities.load();
   return buildApp({
-    gateway:createGateway(config), opportunities,
+    gateway:createGateway(config), opportunities:withPublishedCatalog(opportunities),
     publicOrigin:new URL(config.PUBLIC_API_URL).origin,
     secureCookies:true,
   });

@@ -4,7 +4,7 @@ Solicitud de Maricielo: publicar la versión de main en el proyecto Vercel ya co
 
 - **RF-1.** Una función Node.js sirve las rutas existentes de Fastify, frontend, Three.js y PDF, sin abrir un puerto ni cargar un archivo .env en Vercel.
 - **RF-2.** Supabase y el origen HTTPS se configuran como variables de entorno. Se conserva la comprobación de origen, autenticación y cookies seguras.
-- **RF-3.** La demo serverless utiliza el catálogo público versionado, sin prometer una actualización mediante temporizadores persistentes. El scraping periódico del servidor local sigue disponible. Automatizar el scraping remoto con almacenamiento persistente queda pendiente.
+- **RF-3.** La demo serverless utiliza el catálogo público versionado, sin prometer una actualización mediante temporizadores persistentes. El scraping periódico del servidor local sigue disponible. Actualización del 28 de noviembre: RF-12–14 de la spec 003 añaden workflow diario y lectura de la copia pública compartida, sin temporizadores en Vercel.
 - **RF-4.** Publicar código no aplica migraciones ni cambia permisos de Supabase. La migración 008 sigue pendiente de autorización/aplicación.
 
 ## Tareas

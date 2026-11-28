@@ -8,7 +8,7 @@ Supabase conserva `interest_areas` (catálogo público), `interest_profiles` (re
 
 Las migraciones 003, 004 y 005 ya se aplicaron al proyecto de desarrollo. No volver a ejecutar las anteriores. 004 cambia el conflicto de revisión a SQLSTATE `PT409`; 005 hace lo mismo para la misión histórica, sin modificar respuestas. Se corrigió después de observar una espera real al usar `40001`, que el proveedor reintenta. Referencia: [explicación de Supabase](https://supabase.com/kb/troubleshooting/high-cpu-and-infinite-transaction-retries-when-using-custom-error-codes-in-rpc-functions-77326b).
 
-El catálogo de oportunidades contiene solo metadatos públicos y se guarda en JSON, separado de los intereses privados: [`data/opportunities.json`](../data/opportunities.json) es la copia inicial verificada; `.cache/opportunities.json` es la copia de ejecución, ignorada por Git. Esto evita entregar a las usuarias permisos para escribir un catálogo global o introducir una clave administrativa. No hay una tabla global de oportunidades en Supabase en este incremento. Antes de alojar varias instancias se deberá acordar almacenamiento compartido y una tarea de actualización persistente.
+El catálogo de oportunidades contiene solo metadatos públicos y se guarda en JSON, separado de los intereses privados: [`data/opportunities.json`](../data/opportunities.json) es la copia inicial verificada; `.cache/opportunities.json` es la copia de ejecución, ignorada por Git. Esto evita entregar a las usuarias permisos para escribir un catálogo global o introducir una clave administrativa. No hay una tabla global de oportunidades en Supabase en este incremento. En Vercel, la copia pública de main es compartida entre instancias y se renueva con GitHub Actions; el detalle está en la sección de actualización.
 
 ## Fuentes activas y cobertura · ajuste para Lima
 
@@ -30,7 +30,7 @@ Cobertura limitada: agenda principalmente tecnológica de Lima. No hay todavía 
 npm run opportunities:sync
 ```
 
-Sincroniza solo la fuente local activa; no necesita `.env` ni credenciales. El comando informa estado por fuente y cantidad; devuelve salida distinta de cero si falla una fuente, queda una ficha sin actualizar o no puede guardar la caché. Para renovar intencionalmente la copia pública versionada: `npm run opportunities:sync -- --snapshot`; solo la escribe con una sincronización completa.
+Sincroniza solo la fuente local activa; no necesita `.env` ni credenciales. El comando informa estado por fuente y cantidad; devuelve salida distinta de cero si falla una fuente, queda una ficha sin actualizar o no puede guardar la caché. Para renovar intencionalmente la copia pública versionada: `npm run opportunities:sync -- --snapshot`; escribe también los estados de fallo o bloqueo, conservando las fechas originales de las fichas retenidas. Así un bloqueo de robots elimina los datos afectados del catálogo publicado. El comando sigue devolviendo error si la consulta no fue completa.
 
 El servidor carga la copia local al arrancar, inicia una sincronización en segundo plano y la repite cada 12 horas mientras el proceso esté activo. No ejecuta scraping por cada usuaria ni envía sus intereses a las fuentes. Lee `robots.txt` en cada actualización; bloquea destinos/redirecciones fuera de hack0.dev y rutas ajenas a portada, robots y fichas descubiertas; limita respuestas a 2 MB y solicitudes a 12 segundos. No visita los enlaces externos de inscripción, inicia sesión en fuentes ni acepta URLs de usuarias.
 
@@ -49,3 +49,16 @@ Se muestran primero las oportunidades con más galaxias coincidentes y luego por
 - Prueba real con la cuenta QA autorizada: guardar, recuperar, editar, vacío para arte/cultura, catálogo completo, conflicto HTTP 409 y cierre de sesión. Misión anterior idéntica antes y después. No se modificaron intereses ni respuestas de la cuenta de Maricielo durante QA.
 - Migraciones verificadas con «Success. No rows returned» en Supabase. Consulta posterior: ninguna solicitud antigua de `save_user_interests` en espera.
 - Revisión visual de galaxias en una ventana estrecha y del catálogo en escritorio. En una sesión QA independiente se comprobó el límite de cinco, exploración exclusiva, edición, guardado y regreso al catálogo con filtro de eventos. La selección sin guardar de Maricielo se conservó. La aprobación del equipo y el despliegue remoto siguen pendientes.
+
+
+## Actualización en Vercel · corrección del 28 de noviembre de 2026
+
+La copia publicada había quedado consultada el 13 de noviembre UTC y, al superar siete días, todas sus fichas quedaban ocultas. El timer del servidor local no existe en la función de Vercel.
+
+El workflow `.github/workflows/opportunities.yml` consulta hack0 diariamente a las **03:37 de Lima** (08:37 UTC) y también admite **Run workflow** desde GitHub Actions. Versiona únicamente `data/opportunities.json`, con el token temporal de Actions y sin secretos de Supabase. Si main avanza durante la consulta, el push falla sin forzar ni sobrescribir cambios; se puede volver a ejecutar. Una fuente fallida se publica con su estado y el workflow termina en fallo para que sea visible al equipo.
+
+La función de Vercel lee el JSON público desde una URL fija de raw.githubusercontent.com al abrir eventos y, después, como máximo una vez por hora por instancia. Comparte consultas concurrentes, limita la descarga a cuatro segundos y 2 MB, rechaza redirecciones y valida el esquema. No transmite sesión ni intereses a GitHub. Si hay un fallo conserva la última copia válida y reintenta tras cinco minutos. Una copia más antigua no reemplaza a otra reciente. Los estados bloqueados y los catálogos legítimamente vacíos sí se aplican.
+
+Esto permite recibir datos nuevos sin depender de que los commits del bot provoquen otro despliegue. No hay un temporizador persistente en Vercel ni scraping por cada usuaria. Si pasan 36 horas sin una consulta completa, la pantalla avisa que la agenda necesita actualizarse y enlaza la fuente original. Se mantienen el límite de siete días y el ocultamiento de eventos terminados.
+
+GitHub puede retrasar tareas programadas y desactivarlas después de 60 días de inactividad en repositorios públicos; revisar Actions si la pantalla avisa de desactualización. [Documentación de schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).

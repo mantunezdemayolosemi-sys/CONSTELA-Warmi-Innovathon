@@ -211,10 +211,11 @@ export async function registerWeb(app, { gateway, opportunities, publicOrigin, s
     web.get('/web/opportunities', async (request) => {
       const { token, user } = await identity(request);
       const filters = opportunitiesQuery.parse(request.query);
-      const [interests, discovery] = await Promise.all([
+      const [interests, discovery, snapshot] = await Promise.all([
         gateway.getInterests(token, user.id), gateway.getDiscovery(token, user.id),
+        opportunities.getFresh ? opportunities.getFresh() : opportunities.get(),
       ]);
-      return recommend(opportunities.get(), interests, summarizeDiscovery(discovery), filters);
+      return recommend(snapshot, interests, summarizeDiscovery(discovery), filters);
     });
     web.put('/web/discovery', async (request) => {
       const { token } = await identity(request);

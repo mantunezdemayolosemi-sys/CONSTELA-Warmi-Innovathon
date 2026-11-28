@@ -14,3 +14,9 @@ Revisión y merge humanos pendientes. No se han creado asignaciones ni aprobacio
 - [x] L1 · Agenda pública hack0: sincronización completa de 12 fichas vigentes con país PE, localidad de Lima y enlace original del organizador.
 - [x] L2 · Filtro obligatorio en servidor para recomendaciones, «Todo Lima» y «Quiero explorar»; pruebas excluyen otras ciudades/países, ubicación desconocida y virtuales globales.
 - [x] L3 · Interfaz, copia y documentación actualizadas. `npm run check` y 58 pruebas pasan. Revisión en la sesión existente confirma 12 oportunidades y «Todo Lima», sin cambiar sus galaxias ni respuestas.
+
+## Corrección Vercel (RF-12–14)
+
+- [ ] V1 · Refrescar agenda real de Lima, automatizar snapshot diario y validar una ejecución remota.
+- [x] V2 · Lectura compartida implementada y comprobada: 93 pruebas pasan, incluyendo recuperación desde un snapshot caducado, TTL/concurrencia, errores/redirecciones/tamaño, no retroceder versiones, catálogo vacío/bloqueado y sesión requerida.
+- [ ] V3 · Mejorar mensaje de catálogo desactualizado, publicar main y comprobar eventos en la sesión existente sin cambiar intereses.

@@ -23,3 +23,9 @@ Cuenta → galaxias de interés → percepción de habilidades → seis misiones
 ## Límites
 
 Este incremento no comprueba requisitos individuales, no solicita nivel de experiencia, no aplica a convocatorias, no implementa evaluaciones ni crea evidencia de habilidades. La cobertura depende de fuentes disponibles y puede ser desigual entre galaxias. La fecha del evento no equivale al cierre de inscripción.
+
+## Corrección de eventos vacíos en Vercel · 28 de noviembre de 2026
+
+- **RF-12:** Actualizar el snapshot público diariamente mediante GitHub Actions (08:37 UTC / 03:37 Lima) y ejecución manual. El job modifica solo `data/opportunities.json`, sin credenciales de Supabase y sin forzar cambios concurrentes. Conservar robots.txt, validación de Lima, caducidad y fallos por fuente.
+- **RF-13:** Vercel consulta la copia pública de main al abrir eventos, con caché de una hora por instancia, solicitudes concurrentes compartidas, timeout de cuatro segundos y límite de 2 MB. El dominio y ruta son fijos. Si falla o la copia recibida es anterior, conservar la última válida sin cambiar fechas. No depender de que un commit automático dispare otro despliegue; no ejecutar scraping por usuaria.
+- **RF-14:** Distinguir catálogo sin actualizar de cero coincidencias con filtros. Informar actualización pendiente y ofrecer el enlace a la agenda original, manteniendo los eventos vencidos ocultos.

@@ -42,7 +42,7 @@ El runtime observado en Vercel no admite cargar content-disposition 3 (ESM) desd
 
 ## Catálogo de oportunidades
 
-Esta preparación usa `data/opportunities.json` como catálogo de demo. El scraping cada 12 horas de `src/server.js` sigue siendo para el servidor local persistente; no se ejecuta en la función. Para renovar la demo, generar el catálogo con el scraper, revisar los resultados y actualizar el snapshot versionado antes del despliegue. La sincronización automática remota requiere un trabajo programado y almacenamiento persistente y queda pendiente.
+La copia `data/opportunities.json` se actualiza diariamente mediante el workflow de eventos de Lima. Vercel lee además la última copia pública de main al abrir eventos (caché de una hora por instancia), con timeout y fallback al snapshot validado. No depende de un redeploy para actualizar los datos. El scraping local cada 12 horas sigue disponible. Ver [fuentes y actualización](OPORTUNIDADES.md#actualización-en-vercel--corrección-del-28-de-noviembre-de-2026).
 
 El rate limit en memoria se conserva por instancia; no es un contador global entre funciones. Mantener también los límites de Supabase y revisar la protección del despliegue antes de abrirlo a tráfico amplio.
 
