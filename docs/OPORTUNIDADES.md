@@ -62,3 +62,5 @@ La función de Vercel lee el JSON público desde una URL fija de raw.githubuserc
 Esto permite recibir datos nuevos sin depender de que los commits del bot provoquen otro despliegue. No hay un temporizador persistente en Vercel ni scraping por cada usuaria. Si pasan 36 horas sin una consulta completa, la pantalla avisa que la agenda necesita actualizarse y enlaza la fuente original. Se mantienen el límite de siete días y el ocultamiento de eventos terminados.
 
 GitHub puede retrasar tareas programadas y desactivarlas después de 60 días de inactividad en repositorios públicos; revisar Actions si la pantalla avisa de desactualización. [Documentación de schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+
+Verificación del 28 de noviembre: 93 pruebas pasan y `npm run check` no informa errores. La primera ejecución remota del workflow terminó correctamente; publicó 24 eventos y la página de Vercel mostró esa nueva fecha de consulta tanto en recomendaciones como en Todo Lima. No se modificaron intereses, respuestas, credenciales ni migraciones.

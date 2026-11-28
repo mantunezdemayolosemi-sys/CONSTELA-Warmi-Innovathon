@@ -17,6 +17,6 @@ Revisión y merge humanos pendientes. No se han creado asignaciones ni aprobacio
 
 ## Corrección Vercel (RF-12–14)
 
-- [ ] V1 · Refrescar agenda real de Lima, automatizar snapshot diario y validar una ejecución remota.
+- [x] V1 · 24 eventos de Lima actualizados; workflow diario publicado. Ejecución manual [46155708396](https://github.com/mantunezdemayolosemi-sys/CONSTELA-Warmi-Innovathon/actions/runs/46155708396) completada con éxito y snapshot publicado en 73bba77.
 - [x] V2 · Lectura compartida implementada y comprobada: 93 pruebas pasan, incluyendo recuperación desde un snapshot caducado, TTL/concurrencia, errores/redirecciones/tamaño, no retroceder versiones, catálogo vacío/bloqueado y sesión requerida.
-- [ ] V3 · Mejorar mensaje de catálogo desactualizado, publicar main y comprobar eventos en la sesión existente sin cambiar intereses.
+- [x] V3 · Corrección publicada en main (f2dc9d3), Vercel desplegado correctamente y 24 oportunidades visibles en la sesión existente, en recomendaciones y Todo Lima. Fecha visible de consulta: 28 nov. 2026, 09:38 a. m. (Lima), correspondiente al workflow remoto. Se conservaron intereses y respuestas de la usuaria. Mensaje de catálogo desactualizado implementado; estados de datos cubiertos por pruebas.
