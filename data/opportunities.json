@@ -2,160 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "2289273de76e4548148ed0b4",
-      "title": "VI CNR UNI",
-      "url": "https://luma.com/lg90rvqq",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/vi-cnr-uni-lg90rvqq",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-11-27T16:00:00.000Z",
-      "ends_at": "2026-11-29T01:00:00.000Z",
-      "mode": "in_person",
-      "location": "National University of Engineering, Av. Túpac Amaru 210, Rímac 15333, Peru · Rímac, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "99070e373295fb1f01abe058",
-      "title": "II Jornada de Investigación Multidisciplinaria con Enfoque en Inteligencia Artificial",
-      "url": "https://luma.com/1vlkh0ya",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/ii-jornada-de-investigacion-multidisciplinaria-con-enfoque-en-inteligencia-artif-1vlkh0ya",
-      "type": "event",
-      "galaxies": [
-        "technology",
-        "science"
-      ],
-      "starts_at": "2026-11-28T13:00:00.000Z",
-      "ends_at": "2026-11-29T01:00:00.000Z",
-      "mode": "in_person",
-      "location": "Universidad Tecnológica del Perú - Sede Central, Jirón Hernán Velarde 260, Lima 15046, Peru · Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "06b3806caabc736b21d3d4ff",
-      "title": "JConf Peru 2026 - 28 Nov - La Conferencia para usuarios y desarrolladores Java",
-      "url": "https://www.meetup.com/peru-java-user-group/events/317013493/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/jconf-peru-2026-28-nov-la-conferencia-para-usuarios-y-desarrolladores-java-peru-java-user-group-events-317013493",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-11-28T13:00:00.000Z",
-      "ends_at": "2026-11-28T23:00:00.000Z",
-      "mode": "in_person",
-      "location": "Tomás Ramsey 930, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "a73eb74af9f2c69f0848f3e5",
-      "title": "Microsoft Fabric's Birthday",
-      "url": "https://www.meetup.com/msperu/events/317392939/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/microsoft-fabric-s-birthday-msperu-events-317392939",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-11-28T14:00:00.000Z",
-      "ends_at": "2026-11-28T18:00:00.000Z",
-      "mode": "in_person",
-      "location": "Av.Victor Andres Belaunde 147, Torre Real 2 Via Principal 133 Torre Real Dos - Piso 9, Lima 27, San Isidro 15073, Peru, San Isidro · San Isidro, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "25b4af7071be50915c8cf804",
-      "title": "AWS Student Community Day Lima",
-      "url": "https://www.meetup.com/aws-sbg-at-national-university-of-engineering/events/317124918/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/aws-student-community-day-lima-aws-sbg-at-national-university-of-engineering-events-317124918",
-      "type": "event",
-      "galaxies": [
-        "technology",
-        "social"
-      ],
-      "starts_at": "2026-11-28T14:00:00.000Z",
-      "ends_at": "2026-11-28T22:30:00.000Z",
-      "mode": "in_person",
-      "location": "XXM2+W3V, Av. Túpac Amaru 280, Lima 15333, Peru, Lima · Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "f84724550778ed82d93be4de",
-      "title": "LEADHer – Hackathon para Mujeres",
-      "url": "https://luma.com/miuqrx6v",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/leadher-hackathon-para-mujeres-miuqrx6v",
-      "type": "hackathon",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-11-28T18:30:00.000Z",
-      "ends_at": "2026-11-29T00:30:00.000Z",
-      "mode": "in_person",
-      "location": "Centro de Tecnologías de Información y Comunicaciones, Puerta Nº 5, UNI, Rímac 15333, Peru · Rímac, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "638cffe96945ba4169fd96a7",
-      "title": "Pixel Play Perú: Festival de videojuegos independientes",
-      "url": "https://luma.com/2h33520z",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/pixel-play-peru-festival-de-videojuegos-independientes-2h33520z",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-11-28T19:00:00.000Z",
-      "ends_at": "2026-11-29T01:00:00.000Z",
-      "mode": "in_person",
-      "location": "Cultural Center Ricardo Palma, Av. José Larco 770, Miraflores 15074, Peru · Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
-      "id": "05983432d28b2cdb4260709f",
-      "title": "[PRESENCIAL] Build with Claude Lima pt.3",
-      "url": "https://luma.com/w2nvfldt",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/presencial-build-with-claude-lima-pt-3-w2nvfldt",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-11-28T19:30:00.000Z",
-      "ends_at": "2026-11-29T00:00:00.000Z",
-      "mode": "in_person",
-      "location": "Pontifical Catholic University of Peru, Av. Universitaria 1801, San Miguel 15088, Peru · San Miguel, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
-    },
-    {
       "id": "57c1ddbf0cbcf4b015c07789",
       "title": "🍜Asian Background Social: Lounge Asia (Easy English) @ Lima 6pm",
       "url": "https://www.meetup.com/loungeasiaamericas/events/317251136/",
@@ -172,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "e5894a10869519fbdc7a2a22",
@@ -191,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "db71bdfc601b0d410fc9696a",
@@ -210,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "6f58e99e93e03f3647d0793f",
@@ -229,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "ce9d8341bb02da7244306fad",
@@ -248,7 +94,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "a0bb377a1a1b38e5c0f16919",
@@ -267,7 +113,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "abeaf64a8476a52a928026c9",
@@ -286,7 +132,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "b82c92134b82be23e3494e88",
@@ -305,7 +151,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
+    },
+    {
+      "id": "2bdb768127e1956a807ccfab",
+      "title": "Replit Building Nights ~ Diciembre",
+      "url": "https://luma.com/zwrgxnxz",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/replit-building-nights-diciembre-zwrgxnxz",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-11T23:30:00.000Z",
+      "ends_at": "2026-12-12T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av. José Pardo 230, Miraflores 15074, Peru · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "60bcee1af6ca929f63f9229c",
@@ -324,7 +189,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "b8c994b820b04a32fad14f54",
@@ -343,7 +208,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "ab4061f1687fc490854f0f78",
@@ -362,7 +227,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "0544125a49dcc33011158081",
@@ -381,7 +246,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -400,7 +265,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -419,7 +284,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "75223aaaa7f13f85a97b1cfb",
@@ -438,7 +303,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -458,7 +323,84 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-28T14:38:43.360Z"
+      "checked_at": "2026-11-29T17:08:14.629Z"
+    },
+    {
+      "id": "5b1690bddbf7fd6467e92c04",
+      "title": "CoffeeLabs Lima: construye tu proyecto con Claude AI",
+      "url": "https://luma.com/rtbfc8t2",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/coffeelabs-lima-construye-tu-proyecto-con-claude-ai-rtbfc8t2",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T16:00:00.000Z",
+      "ends_at": "2026-12-19T18:00:00.000Z",
+      "mode": "in_person",
+      "location": "Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-11-29T17:08:14.629Z"
+    },
+    {
+      "id": "6bd75468c810528778184d2a",
+      "title": "Lima, Peru - Clerk Meetup",
+      "url": "https://luma.com/clerk-crdd",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/lima-peru-clerk-meetup-clerk-crdd",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T18:00:00.000Z",
+      "ends_at": "2026-12-19T23:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima, Peru · Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-11-29T17:08:14.629Z"
+    },
+    {
+      "id": "f05fa787cbb1ba55d50c7ff0",
+      "title": ".NET Conf 2026 - Cloud Experts Community / Lima 2027",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/net-conf-2026-cloud-experts-community-lima-2027-cloudexpertsc-events-317336566",
+      "type": "event",
+      "galaxies": [
+        "technology",
+        "social"
+      ],
+      "starts_at": "2027-01-09T14:00:00.000Z",
+      "ends_at": "2027-01-09T18:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-11-29T17:08:14.629Z"
+    },
+    {
+      "id": "7bfeb0ed342616551b48faca",
+      "title": "Global Power Platform & Agent Bootcamp (LIMA)",
+      "url": "https://www.meetup.com/cloudexpertsc/events/316494926/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/global-power-platform-agent-bootcamp-lima-cloudexpertsc-events-316494926",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-02-20T14:00:00.000Z",
+      "ends_at": "2027-02-20T19:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-11-29T17:08:14.629Z"
     }
   ],
   "sources": [
@@ -466,8 +408,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-11-28T14:38:43.360Z",
-      "succeeded_at": "2026-11-28T14:38:43.360Z",
+      "checked_at": "2026-11-29T17:08:14.629Z",
+      "succeeded_at": "2026-11-29T17:08:14.629Z",
       "status": "ok"
     }
   ]
