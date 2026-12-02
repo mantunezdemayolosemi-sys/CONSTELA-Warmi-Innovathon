@@ -2,25 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "57c1ddbf0cbcf4b015c07789",
-      "title": "🍜Asian Background Social: Lounge Asia (Easy English) @ Lima 6pm",
-      "url": "https://www.meetup.com/loungeasiaamericas/events/317251136/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/asian-background-social-lounge-asia-easy-english-lima-6pm-loungeasiaamericas-events-317251136",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-01T00:00:00.000Z",
-      "ends_at": "2026-12-01T05:00:00.000Z",
-      "mode": "in_person",
-      "location": "Piso 10, Jorge Chávez 184, Miraflores 15074, Peru, Miraflores, IL · Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
-    },
-    {
       "id": "e5894a10869519fbdc7a2a22",
       "title": "Product Voices: una noche para escucharnos",
       "url": "https://www.meetup.com/producttank-lima/events/317510536/",
@@ -37,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "db71bdfc601b0d410fc9696a",
@@ -56,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "6f58e99e93e03f3647d0793f",
@@ -75,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "ce9d8341bb02da7244306fad",
@@ -94,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "a0bb377a1a1b38e5c0f16919",
@@ -113,7 +94,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "abeaf64a8476a52a928026c9",
@@ -132,7 +113,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "b82c92134b82be23e3494e88",
@@ -151,7 +132,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "2bdb768127e1956a807ccfab",
@@ -170,7 +151,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "60bcee1af6ca929f63f9229c",
@@ -189,7 +170,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "b8c994b820b04a32fad14f54",
@@ -208,7 +189,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "ab4061f1687fc490854f0f78",
@@ -227,7 +208,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "0544125a49dcc33011158081",
@@ -246,7 +227,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -265,7 +246,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -284,7 +265,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "75223aaaa7f13f85a97b1cfb",
@@ -303,7 +284,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -323,7 +304,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -342,7 +323,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -361,7 +342,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -381,7 +362,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -400,7 +381,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-11-30T21:38:15.718Z"
+      "checked_at": "2026-12-02T06:05:37.521Z"
     }
   ],
   "sources": [
@@ -408,8 +389,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-11-30T21:38:15.718Z",
-      "succeeded_at": "2026-11-30T21:38:15.718Z",
+      "checked_at": "2026-12-02T06:05:37.521Z",
+      "succeeded_at": "2026-12-02T06:05:37.521Z",
       "status": "ok"
     }
   ]
