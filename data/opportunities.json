@@ -18,7 +18,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
+    },
+    {
+      "id": "8962f12eb5e5ac8fcd180931",
+      "title": "Young Adults English Meetup (18–38) ☕ | McDonald's – Risso",
+      "url": "https://www.meetup.com/lince-english-group/events/317613605/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/young-adults-english-meetup-18-38-mcdonald-s-risso-lince-english-group-events-317613605",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-04T21:00:00.000Z",
+      "ends_at": "2026-12-05T00:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av Arequipa, Lince · Lince, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "db71bdfc601b0d410fc9696a",
@@ -37,26 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
-    },
-    {
-      "id": "6f58e99e93e03f3647d0793f",
-      "title": "Invertir desde cero con Takenos x Notion Perú",
-      "url": "https://luma.com/fu3l1g0r",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/invertir-desde-cero-con-takenos-x-notion-peru-fu3l1g0r",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-04T23:30:00.000Z",
-      "ends_at": "2026-12-05T04:00:00.000Z",
-      "mode": "in_person",
-      "location": "Av. José Pardo 230, Miraflores 15074, Peru · Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "ce9d8341bb02da7244306fad",
@@ -75,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "a0bb377a1a1b38e5c0f16919",
@@ -94,7 +94,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "abeaf64a8476a52a928026c9",
@@ -113,7 +113,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "b82c92134b82be23e3494e88",
@@ -132,7 +132,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
+    },
+    {
+      "id": "758878a7c647c04170e7f1d3",
+      "title": "PyDay Lima 2026",
+      "url": "https://luma.com/3dkn676v",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/pyday-lima-2026-3dkn676v",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-11T13:00:00.000Z",
+      "ends_at": "2026-12-12T00:00:00.000Z",
+      "mode": "in_person",
+      "location": "University of Engineering and Technology, Jr. Medrano Silva 165, Barranco 15063, Peru · Barranco, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "2bdb768127e1956a807ccfab",
@@ -151,7 +170,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "60bcee1af6ca929f63f9229c",
@@ -170,7 +189,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "b8c994b820b04a32fad14f54",
@@ -189,14 +208,33 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
+    },
+    {
+      "id": "c83865c1c30fe3915c6c4bb2",
+      "title": "Hot Reload ▲: Lima #2",
+      "url": "https://luma.com/hack0-5u0o",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/hot-reload-lima-2-hack0-5u0o",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-12T15:00:00.000Z",
+      "ends_at": "2026-12-12T18:00:00.000Z",
+      "mode": "in_person",
+      "location": "Jesús María, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "ab4061f1687fc490854f0f78",
-      "title": "AI Content Fest 2026",
+      "title": "[Presencial] AI Content Fest 2026 ed.1",
       "url": "https://luma.com/w2yu6qdi",
       "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/ai-content-fest-2026-w2yu6qdi",
+      "source_url": "https://hack0.dev/eventos/presencial-ai-content-fest-2026-ed-1-w2yu6qdi",
       "type": "event",
       "galaxies": [
         "technology"
@@ -208,7 +246,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "0544125a49dcc33011158081",
@@ -227,7 +265,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -246,7 +284,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
+    },
+    {
+      "id": "233aa296e8aaad610fee26bf",
+      "title": "Evening walk in Barranco. History and stories.",
+      "url": "https://www.meetup.com/travelers-in-lima/events/317623457/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/evening-walk-in-barranco-history-and-stories-travelers-in-lima-events-317623457",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T01:00:00.000Z",
+      "ends_at": "2026-12-19T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -265,7 +322,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "75223aaaa7f13f85a97b1cfb",
@@ -284,7 +341,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -304,7 +361,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -323,7 +380,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -335,53 +392,14 @@
       "galaxies": [
         "technology"
       ],
-      "starts_at": "2026-12-19T18:00:00.000Z",
-      "ends_at": "2026-12-19T23:00:00.000Z",
+      "starts_at": "2026-12-19T20:00:00.000Z",
+      "ends_at": "2026-12-20T00:00:00.000Z",
       "mode": "in_person",
-      "location": "Lima, Peru · Lima · Lima, Perú",
+      "location": "University of Engineering and Technology, Jr. Medrano Silva 165, Barranco 15063, Peru · Barranco, Lima · Lima, Perú",
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
-    },
-    {
-      "id": "f05fa787cbb1ba55d50c7ff0",
-      "title": ".NET Conf 2026 - Cloud Experts Community / Lima 2027",
-      "url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/net-conf-2026-cloud-experts-community-lima-2027-cloudexpertsc-events-317336566",
-      "type": "event",
-      "galaxies": [
-        "technology",
-        "social"
-      ],
-      "starts_at": "2027-01-09T14:00:00.000Z",
-      "ends_at": "2027-01-09T18:00:00.000Z",
-      "mode": "in_person",
-      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
-    },
-    {
-      "id": "7bfeb0ed342616551b48faca",
-      "title": "Global Power Platform & Agent Bootcamp (LIMA)",
-      "url": "https://www.meetup.com/cloudexpertsc/events/316494926/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/global-power-platform-agent-bootcamp-lima-cloudexpertsc-events-316494926",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2027-02-20T14:00:00.000Z",
-      "ends_at": "2027-02-20T19:00:00.000Z",
-      "mode": "in_person",
-      "location": "Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-02T06:05:37.521Z"
+      "checked_at": "2026-12-03T10:36:38.559Z"
     }
   ],
   "sources": [
@@ -389,8 +407,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-02T06:05:37.521Z",
-      "succeeded_at": "2026-12-02T06:05:37.521Z",
+      "checked_at": "2026-12-03T10:36:38.559Z",
+      "succeeded_at": "2026-12-03T10:36:38.559Z",
       "status": "ok"
     }
   ]
