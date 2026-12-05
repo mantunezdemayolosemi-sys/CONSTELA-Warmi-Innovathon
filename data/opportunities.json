@@ -2,63 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "8962f12eb5e5ac8fcd180931",
-      "title": "Young Adults English Meetup (18–38) ☕ | McDonald's – Risso",
-      "url": "https://www.meetup.com/lince-english-group/events/317613605/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/young-adults-english-meetup-18-38-mcdonald-s-risso-lince-english-group-events-317613605",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-04T21:00:00.000Z",
-      "ends_at": "2026-12-05T00:00:00.000Z",
-      "mode": "in_person",
-      "location": "Av Arequipa, Lince · Lince, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
-    },
-    {
-      "id": "db71bdfc601b0d410fc9696a",
-      "title": "[Presencial] Arquitectura de sistemas en Notion (sesión gratuita)",
-      "url": "https://luma.com/zfispzdi",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/presencial-arquitectura-de-sistemas-en-notion-sesion-gratuita-zfispzdi",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-04T22:00:00.000Z",
-      "ends_at": "2026-12-05T00:00:00.000Z",
-      "mode": "in_person",
-      "location": "Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
-    },
-    {
-      "id": "ce9d8341bb02da7244306fad",
-      "title": "[Presencial] CoffeeLabs: Agentes de IA con Notion (sesión gratuita)",
-      "url": "https://luma.com/wv657b2p",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/presencial-coffeelabs-agentes-de-ia-con-notion-sesion-gratuita-wv657b2p",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-05T13:30:00.000Z",
-      "ends_at": "2026-12-05T15:30:00.000Z",
-      "mode": "in_person",
-      "location": "Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
-    },
-    {
       "id": "a0bb377a1a1b38e5c0f16919",
       "title": "[Presencial] CoffeeLabs Lima: Construye tu Segundo Cerebro con IA",
       "url": "https://luma.com/80wrjjoc",
@@ -75,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "abeaf64a8476a52a928026c9",
@@ -94,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "b82c92134b82be23e3494e88",
@@ -113,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "758878a7c647c04170e7f1d3",
@@ -132,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "2bdb768127e1956a807ccfab",
@@ -151,7 +94,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "60bcee1af6ca929f63f9229c",
@@ -170,7 +113,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "b8c994b820b04a32fad14f54",
@@ -189,7 +132,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "c83865c1c30fe3915c6c4bb2",
@@ -208,7 +151,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "ab4061f1687fc490854f0f78",
@@ -227,7 +170,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "0544125a49dcc33011158081",
@@ -246,7 +189,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -265,7 +208,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -284,7 +227,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -303,7 +246,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "75223aaaa7f13f85a97b1cfb",
@@ -322,7 +265,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -342,7 +285,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -361,7 +304,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -380,7 +323,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-04T17:21:27.908Z"
+      "checked_at": "2026-12-05T17:27:37.206Z"
+    },
+    {
+      "id": "f04f93e28bc44902954a1c95",
+      "title": "Travelers meetup. Meet fellow travelers, share your stories & make new friends.",
+      "url": "https://www.meetup.com/travelers-in-lima/events/317636692/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/travelers-meetup-meet-fellow-travelers-share-your-stories-make-new-friends-travelers-in-lima-events-317636692",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-20T01:00:00.000Z",
+      "ends_at": "2026-12-20T05:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-05T17:27:37.206Z"
     }
   ],
   "sources": [
@@ -388,8 +350,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-04T17:21:27.908Z",
-      "succeeded_at": "2026-12-04T17:21:27.908Z",
+      "checked_at": "2026-12-05T17:27:37.206Z",
+      "succeeded_at": "2026-12-05T17:27:37.206Z",
       "status": "ok"
     }
   ]
