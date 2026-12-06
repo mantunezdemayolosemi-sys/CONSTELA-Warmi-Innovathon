@@ -2,44 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "a0bb377a1a1b38e5c0f16919",
-      "title": "[Presencial] CoffeeLabs Lima: Construye tu Segundo Cerebro con IA",
-      "url": "https://luma.com/80wrjjoc",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/presencial-coffeelabs-lima-construye-tu-segundo-cerebro-con-ia-80wrjjoc",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-05T16:00:00.000Z",
-      "ends_at": "2026-12-05T18:00:00.000Z",
-      "mode": "in_person",
-      "location": "Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
-    },
-    {
-      "id": "abeaf64a8476a52a928026c9",
-      "title": ".NET Conf 2026 - My Agents LATAM / Lima",
-      "url": "https://www.meetup.com/my-agents-latam/events/317253972/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/net-conf-2026-my-agents-latam-lima-my-agents-latam-events-317253972",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-05T19:30:00.000Z",
-      "ends_at": "2026-12-06T00:30:00.000Z",
-      "mode": "in_person",
-      "location": "Av. de la Marina 2810, San Miguel 15087, Peru, San Miguel · San Miguel, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
-    },
-    {
       "id": "b82c92134b82be23e3494e88",
       "title": "Language Exchange & international Party / Gringo Tuesdays",
       "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317488237/",
@@ -56,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "758878a7c647c04170e7f1d3",
@@ -75,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "2bdb768127e1956a807ccfab",
@@ -94,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "60bcee1af6ca929f63f9229c",
@@ -113,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "b8c994b820b04a32fad14f54",
@@ -132,7 +94,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
+    },
+    {
+      "id": "05389cdac516c997f81dce1a",
+      "title": "Builders Padel Cup",
+      "url": "https://luma.com/1bn7y3oj",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/builders-padel-cup-1bn7y3oj",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-12T14:00:00.000Z",
+      "ends_at": "2026-12-12T18:00:00.000Z",
+      "mode": "in_person",
+      "location": "Surquillo, Peru · Surquillo, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "c83865c1c30fe3915c6c4bb2",
@@ -151,7 +132,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "ab4061f1687fc490854f0f78",
@@ -170,7 +151,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "0544125a49dcc33011158081",
@@ -189,7 +170,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -208,7 +189,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
+    },
+    {
+      "id": "4d69c43d7299c53938ef658b",
+      "title": "Product Christmas",
+      "url": "https://luma.com/a601fz9h",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/product-christmas-a601fz9h",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-18T00:30:00.000Z",
+      "ends_at": "2026-12-18T03:30:00.000Z",
+      "mode": "in_person",
+      "location": "Lima, Peru · Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -227,7 +227,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -246,7 +246,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "75223aaaa7f13f85a97b1cfb",
@@ -265,7 +265,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -285,7 +285,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -304,7 +304,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -323,7 +323,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
     },
     {
       "id": "f04f93e28bc44902954a1c95",
@@ -342,7 +342,46 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-05T17:27:37.206Z"
+      "checked_at": "2026-12-06T17:25:49.879Z"
+    },
+    {
+      "id": "22aec7ffcc27d68ca0f7fcb1",
+      "title": "Language Exchange & international Party / Gringo Tuesdays",
+      "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317678413/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/language-exchange-international-party-gringo-tuesdays-gringo-tuesdays-language-exchange-international-party-events-317678413",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-22T22:00:00.000Z",
+      "ends_at": "2026-12-23T08:00:00.000Z",
+      "mode": "in_person",
+      "location": "C. Bellavista 215, Miraflores · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-06T17:25:49.879Z"
+    },
+    {
+      "id": "f05fa787cbb1ba55d50c7ff0",
+      "title": ".NET Conf 2026 - Cloud Experts Community / Lima 2027",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336566/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/net-conf-2026-cloud-experts-community-lima-2027-cloudexpertsc-events-317336566",
+      "type": "event",
+      "galaxies": [
+        "technology",
+        "social"
+      ],
+      "starts_at": "2027-01-09T14:00:00.000Z",
+      "ends_at": "2027-01-09T18:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-06T17:25:49.879Z"
     }
   ],
   "sources": [
@@ -350,8 +389,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-05T17:27:37.206Z",
-      "succeeded_at": "2026-12-05T17:27:37.206Z",
+      "checked_at": "2026-12-06T17:25:49.879Z",
+      "succeeded_at": "2026-12-06T17:25:49.879Z",
       "status": "ok"
     }
   ]
