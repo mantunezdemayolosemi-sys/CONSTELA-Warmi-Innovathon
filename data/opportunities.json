@@ -18,7 +18,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
+    },
+    {
+      "id": "2bdb768127e1956a807ccfab",
+      "title": "Replit Building Nights ~ Diciembre",
+      "url": "https://luma.com/zwrgxnxz",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/replit-building-nights-diciembre-zwrgxnxz",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-11T23:30:00.000Z",
+      "ends_at": "2026-12-12T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av. José Pardo 230, Miraflores 15074, Peru · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "60bcee1af6ca929f63f9229c",
@@ -37,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "b8c994b820b04a32fad14f54",
@@ -56,7 +75,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
+    },
+    {
+      "id": "9d033c855ff7e1b5f8637cf5",
+      "title": "Genie One, Genie Agents, Genie Code",
+      "url": "https://www.meetup.com/lima-databricks-user-group/events/317726094/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/genie-one-genie-agents-genie-code-lima-databricks-user-group-events-317726094",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-12T02:00:00.000Z",
+      "ends_at": "2026-12-12T04:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "05389cdac516c997f81dce1a",
@@ -75,7 +113,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "c83865c1c30fe3915c6c4bb2",
@@ -94,14 +132,14 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "ab4061f1687fc490854f0f78",
-      "title": "[Presencial] AI Content Fest 2026 ed.1",
+      "title": "AI Content Fest 2026 ed.1",
       "url": "https://luma.com/w2yu6qdi",
       "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/presencial-ai-content-fest-2026-ed-1-w2yu6qdi",
+      "source_url": "https://hack0.dev/eventos/ai-content-fest-2026-ed-1-w2yu6qdi",
       "type": "event",
       "galaxies": [
         "technology"
@@ -113,7 +151,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "0544125a49dcc33011158081",
@@ -132,7 +170,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -151,7 +189,27 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
+    },
+    {
+      "id": "06542bd53e4448ecf18ef828",
+      "title": "🎄 AWS PRE-FIN DE AÑO: CHOCOLATADA DE COMUNIDAD ☕🚀",
+      "url": "https://www.meetup.com/aws-ug-machine-learning-latam/events/317723882/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/aws-pre-fin-de-ano-chocolatada-de-comunidad-aws-ug-machine-learning-latam-events-317723882",
+      "type": "event",
+      "galaxies": [
+        "technology",
+        "social"
+      ],
+      "starts_at": "2026-12-15T22:00:00.000Z",
+      "ends_at": "2026-12-16T00:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av. Túpac Amaru 210, Rímac 15333, Peru, Rímac · Rímac, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "4d69c43d7299c53938ef658b",
@@ -170,7 +228,45 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
+    },
+    {
+      "id": "6338787915edc67d0b60dcf8",
+      "title": "Cierre de Año AWS Cloud 2026",
+      "url": "https://www.meetup.com/awsperu/events/317756180/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/cierre-de-ano-aws-cloud-2026-awsperu-events-317756180",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T00:00:00.000Z",
+      "ends_at": "2026-12-19T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-11T01:56:52.994Z"
+    },
+    {
+      "id": "7580c96bb829ad676325fba1",
+      "title": "Meetup Presencial Diciembre",
+      "url": "https://www.meetup.com/peru-java-user-group/events/317743960/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/meetup-presencial-diciembre-peru-java-user-group-events-317743960",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T00:45:00.000Z",
+      "ends_at": "2026-12-19T02:45:00.000Z",
+      "mode": "in_person",
+      "location": "Tomás Ramsey 930, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -189,7 +285,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -208,7 +304,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
+    },
+    {
+      "id": "eddb37951aea281975853ce9",
+      "title": "Agent hacking 01: Harness & Second Brain",
+      "url": "https://luma.com/hack0-l8vq",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/agent-hacking-01-harness-second-brain-hack0-l8vq",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T14:30:00.000Z",
+      "ends_at": "2026-12-19T18:30:00.000Z",
+      "mode": "in_person",
+      "location": "San Isidro, Peru · San Isidro, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -228,7 +343,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -247,7 +362,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -266,7 +381,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "f04f93e28bc44902954a1c95",
@@ -285,7 +400,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -304,7 +419,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -324,7 +439,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -343,7 +458,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-09T23:41:25.395Z"
+      "checked_at": "2026-12-11T01:56:52.994Z"
     }
   ],
   "sources": [
@@ -351,8 +466,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-09T23:41:25.395Z",
-      "succeeded_at": "2026-12-09T23:41:25.395Z",
+      "checked_at": "2026-12-11T01:56:52.994Z",
+      "succeeded_at": "2026-12-11T01:56:52.994Z",
       "status": "ok"
     }
   ]
