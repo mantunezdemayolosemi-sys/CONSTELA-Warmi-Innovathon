@@ -18,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "e2496bc226c3588d27ad55b1",
@@ -37,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "06542bd53e4448ecf18ef828",
@@ -57,7 +57,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "4d69c43d7299c53938ef658b",
@@ -76,7 +76,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "6338787915edc67d0b60dcf8",
@@ -95,7 +95,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "7580c96bb829ad676325fba1",
@@ -114,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -133,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -152,7 +152,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "eddb37951aea281975853ce9",
@@ -171,7 +171,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -191,7 +191,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -210,7 +210,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -229,7 +229,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "f04f93e28bc44902954a1c95",
@@ -248,7 +248,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -267,7 +267,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -287,7 +287,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -306,7 +306,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-13T00:29:14.209Z"
+      "checked_at": "2026-12-14T00:04:46.626Z"
     }
   ],
   "sources": [
@@ -314,8 +314,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-13T00:29:14.209Z",
-      "succeeded_at": "2026-12-13T00:29:14.209Z",
+      "checked_at": "2026-12-14T00:04:46.626Z",
+      "succeeded_at": "2026-12-14T00:04:46.626Z",
       "status": "ok"
     }
   ]
