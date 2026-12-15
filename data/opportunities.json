@@ -2,25 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "0544125a49dcc33011158081",
-      "title": "🍜Asian Background Social: Lounge Asia (Easy English) @ Lima 6pm",
-      "url": "https://www.meetup.com/loungeasiaamericas/events/317573352/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/asian-background-social-lounge-asia-easy-english-lima-6pm-loungeasiaamericas-events-317573352",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-15T00:00:00.000Z",
-      "ends_at": "2026-12-15T05:00:00.000Z",
-      "mode": "in_person",
-      "location": "Piso 10, Jorge Chávez 184, Miraflores 15074, Peru, Miraflores, IL · Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
-    },
-    {
       "id": "e2496bc226c3588d27ad55b1",
       "title": "Language Exchange & international Party / Gringo Tuesdays",
       "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317578990/",
@@ -37,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "06542bd53e4448ecf18ef828",
@@ -57,7 +38,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "4d69c43d7299c53938ef658b",
@@ -76,7 +57,27 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
+    },
+    {
+      "id": "04ce3b0de2081e348fb0a6d4",
+      "title": "🎄CHOCOLATADA DE COMUNIDAD AWS☕",
+      "url": "https://www.meetup.com/aws-sbg-at-university-of-the-pacific/events/317797153/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/chocolatada-de-comunidad-aws-aws-sbg-at-university-of-the-pacific-events-317797153",
+      "type": "event",
+      "galaxies": [
+        "technology",
+        "social"
+      ],
+      "starts_at": "2026-12-18T21:00:00.000Z",
+      "ends_at": "2026-12-18T23:00:00.000Z",
+      "mode": "in_person",
+      "location": "Jr. Gral, Jirón Luis Sánchez Cerro 2141 Lima, Jesús María 15072, Peru, Jesús María · Jesús María, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "6338787915edc67d0b60dcf8",
@@ -95,7 +96,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "7580c96bb829ad676325fba1",
@@ -114,7 +115,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -133,7 +134,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -152,7 +153,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "eddb37951aea281975853ce9",
@@ -171,7 +172,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -191,7 +192,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -210,7 +211,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -229,7 +230,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "f04f93e28bc44902954a1c95",
@@ -248,7 +249,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -267,7 +268,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
+    },
+    {
+      "id": "235fee4ea98851a06cd9e8c2",
+      "title": "Planifica tu 2027: proyectos, tareas y conocimiento (sesión gratuita)",
+      "url": "https://luma.com/isjltp9x",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/planifica-tu-2027-proyectos-tareas-y-conocimiento-sesion-gratuita-isjltp9x",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-01-09T13:30:00.000Z",
+      "ends_at": "2027-01-09T15:15:00.000Z",
+      "mode": "in_person",
+      "location": "Centro de Capacitación La Moneda, Av. Arequipa 4545, Miraflores 15046, Peru · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -287,7 +307,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
+    },
+    {
+      "id": "b21f8d6c5c96689cf32736dd",
+      "title": "Construye tu segundo cerebro con IA (taller hands-on)",
+      "url": "https://luma.com/bxlor98g",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/construye-tu-segundo-cerebro-con-ia-taller-hands-on-bxlor98g",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-01-09T15:45:00.000Z",
+      "ends_at": "2027-01-09T17:45:00.000Z",
+      "mode": "in_person",
+      "location": "Centro de Capacitación La Moneda, Av. Arequipa 4545, Miraflores 15046, Peru · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-15T05:35:23.372Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -306,7 +345,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-14T00:04:46.626Z"
+      "checked_at": "2026-12-15T05:35:23.372Z"
     }
   ],
   "sources": [
@@ -314,8 +353,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-14T00:04:46.626Z",
-      "succeeded_at": "2026-12-14T00:04:46.626Z",
+      "checked_at": "2026-12-15T05:35:23.372Z",
+      "succeeded_at": "2026-12-15T05:35:23.372Z",
       "status": "ok"
     }
   ]
