@@ -2,6 +2,25 @@
   "version": 1,
   "items": [
     {
+      "id": "be3dad8f8b051c545c2cdd1e",
+      "title": "Un Café Con Minki",
+      "url": "https://luma.com/6bsfjzo6",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/un-cafe-con-minki-6bsfjzo6",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-18T00:00:00.000Z",
+      "ends_at": "2026-12-18T02:00:00.000Z",
+      "mode": "in_person",
+      "location": "Caffé Bene, Av Dionisio Derteano 140, Lima 15036, Peru · Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-17T15:19:55.570Z"
+    },
+    {
       "id": "04ce3b0de2081e348fb0a6d4",
       "title": "🎄CHOCOLATADA DE COMUNIDAD AWS☕",
       "url": "https://www.meetup.com/aws-sbg-at-university-of-the-pacific/events/317797153/",
@@ -19,7 +38,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "6338787915edc67d0b60dcf8",
@@ -38,7 +57,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "7580c96bb829ad676325fba1",
@@ -57,7 +76,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -76,7 +95,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -95,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "eddb37951aea281975853ce9",
@@ -114,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "ffa21de0b6b8a2570d8fd719",
@@ -134,7 +153,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -153,7 +172,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -172,7 +191,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "f04f93e28bc44902954a1c95",
@@ -191,7 +210,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -210,7 +229,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -229,7 +248,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -249,7 +268,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -268,7 +287,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -287,7 +306,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-16T19:06:08.887Z"
+      "checked_at": "2026-12-17T15:19:55.570Z"
     }
   ],
   "sources": [
@@ -295,8 +314,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-16T19:06:08.887Z",
-      "succeeded_at": "2026-12-16T19:06:08.887Z",
+      "checked_at": "2026-12-17T15:19:55.570Z",
+      "succeeded_at": "2026-12-17T15:19:55.570Z",
       "status": "ok"
     }
   ]
