@@ -2,25 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "be3dad8f8b051c545c2cdd1e",
-      "title": "Un Café Con Minki",
-      "url": "https://luma.com/6bsfjzo6",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/un-cafe-con-minki-6bsfjzo6",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-18T00:00:00.000Z",
-      "ends_at": "2026-12-18T02:00:00.000Z",
-      "mode": "in_person",
-      "location": "Caffé Bene, Av Dionisio Derteano 140, Lima 15036, Peru · Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
-    },
-    {
       "id": "04ce3b0de2081e348fb0a6d4",
       "title": "🎄CHOCOLATADA DE COMUNIDAD AWS☕",
       "url": "https://www.meetup.com/aws-sbg-at-university-of-the-pacific/events/317797153/",
@@ -38,14 +19,14 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
-      "id": "6338787915edc67d0b60dcf8",
-      "title": "Cierre de Año AWS Cloud 2026",
-      "url": "https://www.meetup.com/awsperu/events/317756180/",
+      "id": "eb45573340154113ef43cfa4",
+      "title": "CIERRE DE AÑO CLOUD 2026",
+      "url": "https://www.meetup.com/aws-user-group-chaclacayo/events/317842610/",
       "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/cierre-de-ano-aws-cloud-2026-awsperu-events-317756180",
+      "source_url": "https://hack0.dev/eventos/cierre-de-ano-cloud-2026-aws-user-group-chaclacayo-events-317842610",
       "type": "event",
       "galaxies": [
         "technology"
@@ -53,11 +34,11 @@
       "starts_at": "2026-12-19T00:00:00.000Z",
       "ends_at": "2026-12-19T03:00:00.000Z",
       "mode": "in_person",
-      "location": "Lima · Lima, Perú",
+      "location": "Chaclacayo · Lima, Perú",
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "7580c96bb829ad676325fba1",
@@ -76,7 +57,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "233aa296e8aaad610fee26bf",
@@ -95,7 +76,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "6aaf972cbe4a25ba454b4c29",
@@ -114,7 +95,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
+    },
+    {
+      "id": "66afaa68482ac471213bb986",
+      "title": "FlutterConf Perú 2026",
+      "url": "https://www.meetup.com/flutter-lima/events/317834872/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/flutterconf-peru-2026-flutter-lima-events-317834872",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-19T14:00:00.000Z",
+      "ends_at": "2026-12-19T20:00:00.000Z",
+      "mode": "in_person",
+      "location": "Flora Tristán 310, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "eddb37951aea281975853ce9",
@@ -133,27 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
-    },
-    {
-      "id": "ffa21de0b6b8a2570d8fd719",
-      "title": "Data Days - Grupo de Estudio DP-600/PL-300",
-      "url": "https://www.meetup.com/cloudexpertsc/events/317336527/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/data-days-grupo-de-estudio-dp-600-pl-300-cloudexpertsc-events-317336527",
-      "type": "event",
-      "galaxies": [
-        "technology",
-        "data"
-      ],
-      "starts_at": "2026-12-19T15:00:00.000Z",
-      "ends_at": "2026-12-19T18:00:00.000Z",
-      "mode": "in_person",
-      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "5b1690bddbf7fd6467e92c04",
@@ -172,7 +152,27 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
+    },
+    {
+      "id": "ffa21de0b6b8a2570d8fd719",
+      "title": "Data Days - Grupo de Estudio PL 300 - SQL 2025",
+      "url": "https://www.meetup.com/cloudexpertsc/events/317336527/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/data-days-grupo-de-estudio-pl-300-sql-2025-cloudexpertsc-events-317336527",
+      "type": "event",
+      "galaxies": [
+        "technology",
+        "data"
+      ],
+      "starts_at": "2026-12-19T17:30:00.000Z",
+      "ends_at": "2026-12-19T19:30:00.000Z",
+      "mode": "in_person",
+      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "6bd75468c810528778184d2a",
@@ -191,7 +191,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "f04f93e28bc44902954a1c95",
@@ -210,7 +210,45 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
+    },
+    {
+      "id": "1e635147dd645709d1a55aa0",
+      "title": "Peru Abroad Conference 2026",
+      "url": "https://luma.com/r7qguqlf",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/peru-abroad-conference-2026-r7qguqlf",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-21T14:30:00.000Z",
+      "ends_at": "2026-12-22T01:00:00.000Z",
+      "mode": "in_person",
+      "location": "San Isidro, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-18T15:15:49.331Z"
+    },
+    {
+      "id": "6338787915edc67d0b60dcf8",
+      "title": "Cierre de Año AWS Cloud 2026",
+      "url": "https://www.meetup.com/awsperu/events/317756180/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/cierre-de-ano-aws-cloud-2026-awsperu-events-317756180",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-22T00:00:00.000Z",
+      "ends_at": "2026-12-22T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "San Isidro, Peru, San Isidro · Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -229,7 +267,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -248,7 +286,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -268,7 +306,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -287,7 +325,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -306,7 +344,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-17T15:19:55.570Z"
+      "checked_at": "2026-12-18T15:15:49.331Z"
     }
   ],
   "sources": [
@@ -314,8 +352,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-17T15:19:55.570Z",
-      "succeeded_at": "2026-12-17T15:19:55.570Z",
+      "checked_at": "2026-12-18T15:15:49.331Z",
+      "succeeded_at": "2026-12-18T15:15:49.331Z",
       "status": "ok"
     }
   ]
