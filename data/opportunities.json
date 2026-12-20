@@ -2,140 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "6aaf972cbe4a25ba454b4c29",
-      "title": "n8n Workshop Lima · CoffeeLabs: Automatiza tu negocio con n8n",
-      "url": "https://luma.com/n8n-yzyz",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/n8n-workshop-lima-coffeelabs-automatiza-tu-negocio-con-n8n-n8n-yzyz",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-19T13:30:00.000Z",
-      "ends_at": "2026-12-19T15:30:00.000Z",
-      "mode": "in_person",
-      "location": "Centro de Capacitación La Moneda, Av. Arequipa 4545, Miraflores 15046, Peru · Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
-      "id": "66afaa68482ac471213bb986",
-      "title": "FlutterConf Perú 2026",
-      "url": "https://www.meetup.com/flutter-lima/events/317834872/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/flutterconf-peru-2026-flutter-lima-events-317834872",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-19T14:00:00.000Z",
-      "ends_at": "2026-12-19T20:00:00.000Z",
-      "mode": "in_person",
-      "location": "Flora Tristán 310, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
-      "id": "eddb37951aea281975853ce9",
-      "title": "Agent hacking 01: Harness & Second Brain",
-      "url": "https://luma.com/hack0-l8vq",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/agent-hacking-01-harness-second-brain-hack0-l8vq",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-19T14:30:00.000Z",
-      "ends_at": "2026-12-19T18:30:00.000Z",
-      "mode": "in_person",
-      "location": "San Isidro, Peru · San Isidro, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
-      "id": "5b1690bddbf7fd6467e92c04",
-      "title": "CoffeeLabs Lima: construye tu proyecto con Claude AI",
-      "url": "https://luma.com/rtbfc8t2",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/coffeelabs-lima-construye-tu-proyecto-con-claude-ai-rtbfc8t2",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-19T16:00:00.000Z",
-      "ends_at": "2026-12-19T18:00:00.000Z",
-      "mode": "in_person",
-      "location": "Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
-      "id": "ffa21de0b6b8a2570d8fd719",
-      "title": "Data Days - Grupo de Estudio PL 300 - SQL 2025",
-      "url": "https://www.meetup.com/cloudexpertsc/events/317336527/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/data-days-grupo-de-estudio-pl-300-sql-2025-cloudexpertsc-events-317336527",
-      "type": "event",
-      "galaxies": [
-        "technology",
-        "data"
-      ],
-      "starts_at": "2026-12-19T17:30:00.000Z",
-      "ends_at": "2026-12-19T19:30:00.000Z",
-      "mode": "in_person",
-      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
-      "id": "6bd75468c810528778184d2a",
-      "title": "Lima, Peru - Clerk Meetup",
-      "url": "https://luma.com/clerk-crdd",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/lima-peru-clerk-meetup-clerk-crdd",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-19T20:00:00.000Z",
-      "ends_at": "2026-12-20T00:00:00.000Z",
-      "mode": "in_person",
-      "location": "University of Engineering and Technology, Jr. Medrano Silva 165, Barranco 15063, Peru · Barranco, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
-      "id": "f04f93e28bc44902954a1c95",
-      "title": "Travelers meetup. Meet fellow travelers, share your stories & make new friends.",
-      "url": "https://www.meetup.com/travelers-in-lima/events/317636692/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/travelers-meetup-meet-fellow-travelers-share-your-stories-make-new-friends-travelers-in-lima-events-317636692",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-20T01:00:00.000Z",
-      "ends_at": "2026-12-20T05:00:00.000Z",
-      "mode": "in_person",
-      "location": "Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
-    },
-    {
       "id": "1e635147dd645709d1a55aa0",
       "title": "Peru Abroad Conference 2026",
       "url": "https://luma.com/r7qguqlf",
@@ -152,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     },
     {
       "id": "6338787915edc67d0b60dcf8",
@@ -171,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -190,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -209,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -229,7 +95,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -248,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -267,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-19T14:34:01.907Z"
+      "checked_at": "2026-12-20T14:46:39.230Z"
     }
   ],
   "sources": [
@@ -275,8 +141,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-19T14:34:01.907Z",
-      "succeeded_at": "2026-12-19T14:34:01.907Z",
+      "checked_at": "2026-12-20T14:46:39.230Z",
+      "succeeded_at": "2026-12-20T14:46:39.230Z",
       "status": "ok"
     }
   ]
