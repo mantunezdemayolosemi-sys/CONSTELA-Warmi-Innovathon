@@ -18,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     },
     {
       "id": "6338787915edc67d0b60dcf8",
@@ -37,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     },
     {
       "id": "22aec7ffcc27d68ca0f7fcb1",
@@ -56,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -75,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -95,7 +95,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -114,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -133,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-20T14:46:39.230Z"
+      "checked_at": "2026-12-21T18:10:04.658Z"
     }
   ],
   "sources": [
@@ -141,8 +141,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-20T14:46:39.230Z",
-      "succeeded_at": "2026-12-20T14:46:39.230Z",
+      "checked_at": "2026-12-21T18:10:04.658Z",
+      "succeeded_at": "2026-12-21T18:10:04.658Z",
       "status": "ok"
     }
   ]
