@@ -4,10 +4,13 @@ Solicitud de Maricielo: publicar la versión de main en el proyecto Vercel ya co
 
 - **RF-1.** Una función Node.js sirve las rutas existentes de Fastify, frontend, Three.js y PDF, sin abrir un puerto ni cargar un archivo .env en Vercel.
 - **RF-2.** Supabase y el origen HTTPS se configuran como variables de entorno. Se conserva la comprobación de origen, autenticación y cookies seguras.
+- **RF-2a.** En producción, si la URL configurada pertenece a la pareja de dominios de Constela verificada en Vercel, las escrituras web admiten ambos dominios HTTPS únicamente cuando el origen coincide con el host de destino. No se confía en otros subdominios ni en cabeceras reenviadas. Cada dominio mantiene sus propias cookies.
 - **RF-3.** La demo serverless utiliza el catálogo público versionado, sin prometer una actualización mediante temporizadores persistentes. El scraping periódico del servidor local sigue disponible. Actualización del 28 de noviembre: RF-12–14 de la spec 003 añaden workflow diario y lectura de la copia pública compartida, sin temporizadores en Vercel.
 - **RF-4.** Publicar código no aplica migraciones ni cambia permisos de Supabase. La migración 008 sigue pendiente de autorización/aplicación.
 
 ## Tareas
+
+- [x] V4 · Pruebas locales del adaptador para inicio y renovación en los dos dominios, rechazo de orígenes ajenos o cruzados y aislamiento de otros entornos (RF-2a). Si falta la expiración de sesión, usar 3600 segundos enteros para evitar un error al guardar la cookie.
 
 - [x] V1 · Adaptador y empaquetado preparados. 87 pruebas locales pasan; el adaptador verifica rutas/assets, arranque concurrente, rechazo de origen ajeno, sesión requerida y recuperación ante error sin revelar configuración. Empaquetado remoto pendiente de V3.
 - [x] V2 · Guía en docs/VERCEL.md con variables, origen de Supabase, catálogo de demo y pasos de despliegue.

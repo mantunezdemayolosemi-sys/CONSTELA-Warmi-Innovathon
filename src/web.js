@@ -14,7 +14,7 @@ import { renderPortfolioPdf } from './portfolio-pdf.js';
 const accessName = 'constela_access';
 const refreshName = 'constela_refresh';
 
-export async function registerWeb(app, { gateway, opportunities, publicOrigin, secureCookies, authLimit }) {
+export async function registerWeb(app, { gateway, opportunities, publicOrigin, allowedOrigins, secureCookies, authLimit }) {
   await app.register(cookie);
   await app.register(fastifyStatic, {
     root: fileURLToPath(new URL('../public/', import.meta.url)),
@@ -33,7 +33,8 @@ export async function registerWeb(app, { gateway, opportunities, publicOrigin, s
 
   const cookieOptions = { httpOnly: true, secure: secureCookies, sameSite: 'lax', path: '/web/' };
   function saveSession(reply, session) {
-    const ttl = Math.max(1, (session.expires_at ?? (Date.now() / 1000 + 3600)) - Math.floor(Date.now() / 1000));
+    const now = Math.floor(Date.now() / 1000);
+    const ttl = Math.max(1, (session.expires_at ?? (now + 3600)) - now);
     reply.setCookie(accessName, session.access_token, { ...cookieOptions, maxAge: ttl });
     reply.setCookie(refreshName, session.refresh_token, { ...cookieOptions, maxAge: 7 * 24 * 3600 });
   }
@@ -57,8 +58,12 @@ export async function registerWeb(app, { gateway, opportunities, publicOrigin, s
 
   await app.register(async (web) => {
     web.addHook('onRequest', async (request) => {
-      if (!['GET', 'HEAD'].includes(request.method) &&
-          (request.headers.origin !== publicOrigin || request.headers['sec-fetch-site'] === 'cross-site')) {
+      if (['GET', 'HEAD'].includes(request.method)) return;
+      const { origin, host } = request.headers;
+      const matchesOrigin = allowedOrigins
+        ? allowedOrigins.includes(origin) && origin === 'https://' + host
+        : origin === publicOrigin;
+      if (!matchesOrigin || request.headers['sec-fetch-site'] === 'cross-site') {
         throw new ServiceError(403, 'INVALID_ORIGIN', 'Abre Constela en la dirección original para continuar.');
       }
     });

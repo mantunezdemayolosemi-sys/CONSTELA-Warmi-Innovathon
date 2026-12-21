@@ -2,7 +2,42 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import inject from 'light-my-request';
 import { buildApp } from '../src/app.js';
-import { createServerlessHandler } from '../api/serverless.js';
+import { createServerlessHandler, vercelWebOrigins } from '../api/serverless.js';
+
+test('los dos dominios de producción permiten iniciar y renovar sesión solo en su propio host', async t => {
+  const previous = 'https://constela-warmi-innovathon.vercel.app';
+  const current = 'https://constela-innovathon.vercel.app';
+  const session = { access_token: 'fixture-access', refresh_token: 'fixture-refresh' };
+  const login = async () => ({ user: { id: 'fixture' }, session });
+  const app = await buildApp({
+    gateway: { login, refresh: login }, secureCookies: true,
+    ...vercelWebOrigins(previous, 'production'),
+  });
+  t.after(() => app.close());
+  const handler = createServerlessHandler(async () => app);
+  const submit = (headers, url = '/web/login') => inject(handler, {
+    method: 'POST', url, headers,
+    payload: { email: 'fixture@example.invalid', password: 'fixture-password' },
+  });
+  for (const origin of [current, previous]) {
+    const headers = { origin, host: new URL(origin).host, 'sec-fetch-site': 'same-origin' };
+    const response = await submit(headers);
+    assert.equal(response.statusCode, 200);
+    assert.match(response.headers['set-cookie'][0], /Max-Age=3600/);
+    assert.ok(response.headers['set-cookie'].every(c => c.includes('Secure') && !/domain=/i.test(c)));
+    assert.equal((await submit({ ...headers, cookie: 'constela_refresh=fixture-refresh' }, '/web/refresh')).statusCode, 200);
+  }
+  const host = new URL(current).host;
+  for (const headers of [
+    { host, origin: previous }, { host }, { host, origin: current, 'sec-fetch-site': 'cross-site' },
+    { host: 'other.vercel.app', origin: 'https://other.vercel.app' },
+    { host: 'other.vercel.app', origin: current, 'x-forwarded-host': host },
+  ]) {
+    assert.equal((await submit(headers)).statusCode, 403);
+  }
+  assert.deepEqual(vercelWebOrigins(previous, 'preview'), { publicOrigin: previous });
+  assert.deepEqual(vercelWebOrigins('https://other.example', 'production'), { publicOrigin: 'https://other.example' });
+});
 
 test('el adaptador serverless sirve rutas y assets y reutiliza el arranque concurrente', async t => {
   let initializations=0;

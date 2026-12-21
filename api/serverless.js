@@ -4,6 +4,19 @@ import { createGateway } from '../src/supabase.js';
 import { createOpportunityCatalog } from '../src/opportunities.js';
 import { withPublishedCatalog } from '../src/published-opportunities.js';
 
+// Only the two production domains assigned to this project in Vercel.
+const productionOrigins = [
+  'https://constela-innovathon.vercel.app',
+  'https://constela-warmi-innovathon.vercel.app',
+];
+
+export function vercelWebOrigins(publicUrl, environment) {
+  const publicOrigin = new URL(publicUrl).origin;
+  return environment === 'production' && productionOrigins.includes(publicOrigin)
+    ? { publicOrigin, allowedOrigins: productionOrigins }
+    : { publicOrigin };
+}
+
 // One initialized application per warm function; never start a listening port.
 export function createServerlessHandler(initialize) {
   let ready;
@@ -30,7 +43,7 @@ export default createServerlessHandler(async () => {
   await opportunities.load();
   return buildApp({
     gateway:createGateway(config), opportunities:withPublishedCatalog(opportunities),
-    publicOrigin:new URL(config.PUBLIC_API_URL).origin,
+    ...vercelWebOrigins(config.PUBLIC_API_URL, process.env.VERCEL_ENV),
     secureCookies:true,
   });
 });

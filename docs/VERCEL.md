@@ -30,7 +30,9 @@ Configurar en Vercel, para Production:
 | `PUBLIC_API_URL` | Dominio HTTPS definitivo de la demo, por ejemplo `https://TU-PROYECTO.vercel.app` |
 | `NODE_ENV` | Opcional: el adaptador fuerza `production` |
 
-El origen debe coincidir con el dominio desde el que se abre Constela. Una Preview con otro dominio requiere su propia configuración de origen. No se acepta automáticamente cualquier Host u Origin enviado por el navegador.
+El acceso principal es [Ingresar a Constela](https://constela-innovathon.vercel.app/ingresar). En producción, si `PUBLIC_API_URL` apunta a uno de los dos dominios de Constela, se acepta también el otro: `constela-innovathon.vercel.app` y `constela-warmi-innovathon.vercel.app`. Cada formulario solo puede enviar datos a su propio dominio. Las cookies son independientes, así que al cambiar de dirección se inicia sesión con la cuenta existente. Una Preview usa únicamente su origen configurado.
+
+Al cambiar de dominio, revisar la lista de producción en `api/serverless.js` y retirar cualquier alias que deje de pertenecer al proyecto. Actualizar también `PUBLIC_API_URL` para los enlaces de confirmación y volver a desplegar.
 
 En Supabase Auth → URL Configuration, configurar Site URL y permitir el retorno exacto `https://TU-PROYECTO.vercel.app/auth/confirmed`. Mantener las direcciones locales si el equipo continúa usándolas. No ejecutar migraciones ya aplicadas. La migración 008 continúa pendiente en el proyecto compartido y no se aplica con un push.
 
