@@ -2,44 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "1e635147dd645709d1a55aa0",
-      "title": "Peru Abroad Conference 2026",
-      "url": "https://luma.com/r7qguqlf",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/peru-abroad-conference-2026-r7qguqlf",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-21T14:30:00.000Z",
-      "ends_at": "2026-12-22T01:00:00.000Z",
-      "mode": "in_person",
-      "location": "San Isidro, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
-    },
-    {
-      "id": "6338787915edc67d0b60dcf8",
-      "title": "Cierre de Año AWS Cloud 2026",
-      "url": "https://www.meetup.com/awsperu/events/317756180/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/cierre-de-ano-aws-cloud-2026-awsperu-events-317756180",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-22T00:00:00.000Z",
-      "ends_at": "2026-12-22T03:00:00.000Z",
-      "mode": "in_person",
-      "location": "San Isidro, Peru, San Isidro · Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
-    },
-    {
       "id": "22aec7ffcc27d68ca0f7fcb1",
       "title": "Language Exchange & international Party / Gringo Tuesdays",
       "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317678413/",
@@ -56,7 +18,102 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
+      "checked_at": "2026-12-22T16:06:35.952Z"
+    },
+    {
+      "id": "70ecb5296fbb4ef7fb73908d",
+      "title": "Cierre de año",
+      "url": "https://www.meetup.com/pythonperu/events/317886056/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/cierre-de-ano-pythonperu-events-317886056",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-23T00:00:00.000Z",
+      "ends_at": "2026-12-23T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-22T16:06:35.952Z"
+    },
+    {
+      "id": "2697520390db0bbd99107aaa",
+      "title": "Meditación Sahaja Yoga gratuita",
+      "url": "https://www.meetup.com/lima-meditacion-meetup/events/317902551/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/meditacion-sahaja-yoga-gratuita-lima-meditacion-meetup-events-317902551",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-26T22:00:00.000Z",
+      "ends_at": "2026-12-27T00:00:00.000Z",
+      "mode": "in_person",
+      "location": "Ca. Manuel A.Fuentes 940, San Isidro · San Isidro, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-22T16:06:35.952Z"
+    },
+    {
+      "id": "4e0024804744784a772b4f4b",
+      "title": "🍜Asian Background Social: Lounge Asia (Easy English) @ Lima 6pm",
+      "url": "https://www.meetup.com/loungeasiaamericas/events/317755336/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/asian-background-social-lounge-asia-easy-english-lima-6pm-loungeasiaamericas-events-317755336",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2026-12-29T00:00:00.000Z",
+      "ends_at": "2026-12-29T05:00:00.000Z",
+      "mode": "in_person",
+      "location": "C. Independencia 121, Miraflores 15074, Peru, Miraflores, IL · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-22T16:06:35.952Z"
+    },
+    {
+      "id": "7bd23bf931c78c9fc3e528fd",
+      "title": "Language Exchange & international Party / Gringo Tuesdays",
+      "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317853677/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/language-exchange-international-party-gringo-tuesdays-gringo-tuesdays-language-exchange-international-party-events-317853677",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-01-05T22:00:00.000Z",
+      "ends_at": "2027-01-06T08:00:00.000Z",
+      "mode": "in_person",
+      "location": "C. Bellavista 215, Miraflores · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-22T16:06:35.952Z"
+    },
+    {
+      "id": "1119123e0cfb12ca318f03ad",
+      "title": "Evening walk in Miraflores. History and stories.",
+      "url": "https://www.meetup.com/travelers-in-lima/events/317892702/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/evening-walk-in-miraflores-history-and-stories-travelers-in-lima-events-317892702",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-01-09T01:00:00.000Z",
+      "ends_at": "2027-01-09T03:00:00.000Z",
+      "mode": "in_person",
+      "location": "Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-22T16:06:35.952Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -75,7 +132,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
+      "checked_at": "2026-12-22T16:06:35.952Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -95,7 +152,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
+      "checked_at": "2026-12-22T16:06:35.952Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -114,7 +171,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
+      "checked_at": "2026-12-22T16:06:35.952Z"
+    },
+    {
+      "id": "06b929206e2e0bad199d8222",
+      "title": "Language Exchange & international Party / Gringo Tuesdays",
+      "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317874021/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/language-exchange-international-party-gringo-tuesdays-gringo-tuesdays-language-exchange-international-party-events-317874021",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-01-12T22:00:00.000Z",
+      "ends_at": "2027-01-13T08:00:00.000Z",
+      "mode": "in_person",
+      "location": "C. Bellavista 215, Miraflores · Miraflores, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-22T16:06:35.952Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -133,7 +209,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-21T18:10:04.658Z"
+      "checked_at": "2026-12-22T16:06:35.952Z"
     }
   ],
   "sources": [
@@ -141,8 +217,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-21T18:10:04.658Z",
-      "succeeded_at": "2026-12-21T18:10:04.658Z",
+      "checked_at": "2026-12-22T16:06:35.952Z",
+      "succeeded_at": "2026-12-22T16:06:35.952Z",
       "status": "ok"
     }
   ]
