@@ -2,42 +2,23 @@
   "version": 1,
   "items": [
     {
-      "id": "22aec7ffcc27d68ca0f7fcb1",
-      "title": "Language Exchange & international Party / Gringo Tuesdays",
-      "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317678413/",
+      "id": "78af97e660e28f95a3e8a4bc",
+      "title": "LEAD UTP Awards 2026",
+      "url": "https://luma.com/hnvx3juj",
       "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/language-exchange-international-party-gringo-tuesdays-gringo-tuesdays-language-exchange-international-party-events-317678413",
+      "source_url": "https://hack0.dev/eventos/lead-utp-awards-2026-hnvx3juj",
       "type": "event",
       "galaxies": [
         "technology"
       ],
-      "starts_at": "2026-12-22T22:00:00.000Z",
-      "ends_at": "2026-12-23T08:00:00.000Z",
+      "starts_at": "2026-12-23T22:00:00.000Z",
+      "ends_at": "2026-12-24T03:00:00.000Z",
       "mode": "in_person",
-      "location": "C. Bellavista 215, Miraflores · Miraflores, Lima · Lima, Perú",
+      "location": "Cultural Center Ricardo Palma, Av. José Larco 770, Miraflores 15074, Peru · Miraflores, Lima · Lima, Perú",
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
-    },
-    {
-      "id": "70ecb5296fbb4ef7fb73908d",
-      "title": "Cierre de año",
-      "url": "https://www.meetup.com/pythonperu/events/317886056/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/cierre-de-ano-pythonperu-events-317886056",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-23T00:00:00.000Z",
-      "ends_at": "2026-12-23T03:00:00.000Z",
-      "mode": "in_person",
-      "location": "Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "2697520390db0bbd99107aaa",
@@ -56,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "4e0024804744784a772b4f4b",
@@ -75,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "7bd23bf931c78c9fc3e528fd",
@@ -94,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "1119123e0cfb12ca318f03ad",
@@ -113,7 +94,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -132,7 +113,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -152,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -171,7 +152,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "06b929206e2e0bad199d8222",
@@ -190,7 +171,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -209,7 +190,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-22T16:06:35.952Z"
+      "checked_at": "2026-12-23T15:58:19.644Z"
     }
   ],
   "sources": [
@@ -217,8 +198,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-22T16:06:35.952Z",
-      "succeeded_at": "2026-12-22T16:06:35.952Z",
+      "checked_at": "2026-12-23T15:58:19.644Z",
+      "succeeded_at": "2026-12-23T15:58:19.644Z",
       "status": "ok"
     }
   ]
