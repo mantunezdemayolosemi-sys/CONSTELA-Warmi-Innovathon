@@ -18,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "4e0024804744784a772b4f4b",
@@ -37,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "7bd23bf931c78c9fc3e528fd",
@@ -56,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "1119123e0cfb12ca318f03ad",
@@ -75,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -94,7 +94,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -114,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -133,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "06b929206e2e0bad199d8222",
@@ -152,7 +152,26 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
+    },
+    {
+      "id": "c757dccfdbe74a627a82cf45",
+      "title": "Microsoft Ignite //localhost: Lima, Perú",
+      "url": "https://www.meetup.com/ms-ignite-localhost/events/317650661/",
+      "source_id": "hack0",
+      "source_url": "https://hack0.dev/eventos/microsoft-ignite-localhost-lima-peru-ms-ignite-localhost-events-317650661",
+      "type": "event",
+      "galaxies": [
+        "technology"
+      ],
+      "starts_at": "2027-01-23T16:30:00.000Z",
+      "ends_at": "2027-01-23T21:00:00.000Z",
+      "mode": "in_person",
+      "location": "Av. Javier Prado Oeste 2501, Magdalena del Mar 15076, Peru, Magdalena del Mar · Magdalena del Mar, Lima · Lima, Perú",
+      "deadline": null,
+      "country": "PE",
+      "city": "lima",
+      "checked_at": "2026-12-26T15:12:34.725Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -171,7 +190,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-25T15:56:35.362Z"
+      "checked_at": "2026-12-26T15:12:34.725Z"
     }
   ],
   "sources": [
@@ -179,8 +198,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-25T15:56:35.362Z",
-      "succeeded_at": "2026-12-25T15:56:35.362Z",
+      "checked_at": "2026-12-26T15:12:34.725Z",
+      "succeeded_at": "2026-12-26T15:12:34.725Z",
       "status": "ok"
     }
   ]
