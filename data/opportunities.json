@@ -2,25 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "2697520390db0bbd99107aaa",
-      "title": "Meditación Sahaja Yoga gratuita",
-      "url": "https://www.meetup.com/lima-meditacion-meetup/events/317902551/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/meditacion-sahaja-yoga-gratuita-lima-meditacion-meetup-events-317902551",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-26T22:00:00.000Z",
-      "ends_at": "2026-12-27T00:00:00.000Z",
-      "mode": "in_person",
-      "location": "Ca. Manuel A.Fuentes 940, San Isidro · San Isidro, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
-    },
-    {
       "id": "4e0024804744784a772b4f4b",
       "title": "🍜Asian Background Social: Lounge Asia (Easy English) @ Lima 6pm",
       "url": "https://www.meetup.com/loungeasiaamericas/events/317755336/",
@@ -37,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "7bd23bf931c78c9fc3e528fd",
@@ -56,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "1119123e0cfb12ca318f03ad",
@@ -75,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -94,7 +75,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -114,7 +95,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -133,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "06b929206e2e0bad199d8222",
@@ -152,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "c757dccfdbe74a627a82cf45",
@@ -171,7 +152,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -190,7 +171,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-26T15:12:34.725Z"
+      "checked_at": "2026-12-27T15:36:23.862Z"
     }
   ],
   "sources": [
@@ -198,8 +179,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-26T15:12:34.725Z",
-      "succeeded_at": "2026-12-26T15:12:34.725Z",
+      "checked_at": "2026-12-27T15:36:23.862Z",
+      "succeeded_at": "2026-12-27T15:36:23.862Z",
       "status": "ok"
     }
   ]
