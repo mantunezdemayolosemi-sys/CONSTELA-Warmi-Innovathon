@@ -2,25 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "4e0024804744784a772b4f4b",
-      "title": "🍜Asian Background Social: Lounge Asia (Easy English) @ Lima 6pm",
-      "url": "https://www.meetup.com/loungeasiaamericas/events/317755336/",
-      "source_id": "hack0",
-      "source_url": "https://hack0.dev/eventos/asian-background-social-lounge-asia-easy-english-lima-6pm-loungeasiaamericas-events-317755336",
-      "type": "event",
-      "galaxies": [
-        "technology"
-      ],
-      "starts_at": "2026-12-29T00:00:00.000Z",
-      "ends_at": "2026-12-29T05:00:00.000Z",
-      "mode": "in_person",
-      "location": "C. Independencia 121, Miraflores 15074, Peru, Miraflores, IL · Miraflores, Lima · Lima, Perú",
-      "deadline": null,
-      "country": "PE",
-      "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
-    },
-    {
       "id": "7bd23bf931c78c9fc3e528fd",
       "title": "Language Exchange & international Party / Gringo Tuesdays",
       "url": "https://www.meetup.com/gringo-tuesdays-language-exchange-international-party/events/317853677/",
@@ -37,7 +18,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "1119123e0cfb12ca318f03ad",
@@ -56,7 +37,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "235fee4ea98851a06cd9e8c2",
@@ -75,7 +56,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "f05fa787cbb1ba55d50c7ff0",
@@ -95,7 +76,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "b21f8d6c5c96689cf32736dd",
@@ -114,7 +95,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "06b929206e2e0bad199d8222",
@@ -133,7 +114,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "c757dccfdbe74a627a82cf45",
@@ -152,7 +133,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     },
     {
       "id": "7bfeb0ed342616551b48faca",
@@ -171,7 +152,7 @@
       "deadline": null,
       "country": "PE",
       "city": "lima",
-      "checked_at": "2026-12-28T19:22:54.833Z"
+      "checked_at": "2026-12-29T16:44:24.234Z"
     }
   ],
   "sources": [
@@ -179,8 +160,8 @@
       "id": "hack0",
       "name": "hack0 · agenda de Lima",
       "url": "https://hack0.dev/",
-      "checked_at": "2026-12-28T19:22:54.833Z",
-      "succeeded_at": "2026-12-28T19:22:54.833Z",
+      "checked_at": "2026-12-29T16:44:24.234Z",
+      "succeeded_at": "2026-12-29T16:44:24.234Z",
       "status": "ok"
     }
   ]
